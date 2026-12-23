@@ -1,2 +1,5 @@
-# codeaibc-agha369-hotel-and-guest-house
-hotel-and-guest-house by Muhammad Masna
+# hotel-and-guest-house
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/hotel-and-guest-house/
